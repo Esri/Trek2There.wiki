@@ -7,7 +7,7 @@
       - 27 - Project inception
    - September
       - 09 - Name and design milestone
-      - 23 - feature complete milestone
+      - 23 - Feature complete milestone
    - October
       - 06 - Push to stores
       - 10 - Release Announcement
