@@ -15,4 +15,3 @@
       - 06 - Push to stores
       - 10 - Release Announcement
 
-## Tests
