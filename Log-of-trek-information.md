@@ -27,8 +27,9 @@ On iOS, connect your device to your desktop to computer using iTunes or another 
 
 ## View trek log information
  - Browse to ArcGIS > AppStudio > Data on your device
- - Copy the .sqlite file 
-
+ - Copy the .sqlite file to your desktop
+ - Open the .sqlite database in a database editor. An example editor is DB Browser for SQLite.
+ - If you are using DB Browser for SQLite, look at 
 
 
 
