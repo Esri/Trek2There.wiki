@@ -1,14 +1,14 @@
 Trek2There can log trek information for analysis post travel. Data that is logged comes from the positionSource and will vary depending on what information is available from your device. Information that can be saved is:
 
-- timestamp
-- pos_lat
-- pos_long
-- pos_dir
-- klat
-- klong
-- az_to
-- dist_to
-- degrees_off
+- timestamp - time and date of position capture
+- pos_lat - position latitude
+- pos_long - position longitude
+- pos_dir - direction from position to the destination
+- klat - destination latitude
+- klong - destination longitude
+- az_to - angle to destination
+- dist_to - distance to destination
+- degrees_off - 
 
 This information is saved to a sqlite database on your device. You can copy this file to your desktop for analysis after completing your trek.
 
