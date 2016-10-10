@@ -12,24 +12,29 @@ Trek2There can log trek information for analysis post travel. Data that is logge
 
 This information is saved to a sqlite database on your device. You can copy this file to your desktop for analysis after completing your trek.
 
-In version 1.0 of Trek2There there is no UI in the app to enable logging. 
+Logging is considered an advanced activity and can be enabled by a 'secret' action in the UI. Tap and hold on the version number on the About screen (About screen is accessed from the Settings page). Tap and hold the version number and see a "+" symbol appear to the right. "+" indicates that logging is enabled. Tap and hold the version number again and see a "-" symbol replace the "+". "-" indicates that logging is disabled. When you close the About page and return the "+" and "-" will not be shown, but the last choice will be remembered. You can tap and hold the version number to change the setting again.
 
-If you require logging you must edit the app settings file on your device. Once enabled and after treking to a location, you will see a .sqlite database in the settings folder of your device. You can copy this file off your device for analysis. Trekking to each new location, will add a new table of data to this file. This file can be deleted reclaim memory on your device. If you delete the .sqlite file, a new one will be created next time you chose a destination to trek to.
+The sqlite database is only created after ending your first trek (ie: you need to have set as destination and tapped "End" on the main screen. After the database has been created, each new trek will appear in the database only after you have set a destination and tapped "End" on the main screen.
 
-## Edit settings file to enable logging
- - Browse to ArcGIS > AppStudio > Settings on your device
- - Open (or copy to your desktop for editing) 12cbc447e1d44f1881155.json 
- - change "logTreks":false to "logTreks":true and save the file
+You can copy this sqlite database off your device for analysis. Trekking to each new location, will add a new table of data to this file. This file can be deleted to reclaim memory on your device. If you delete the .sqlite file, a new one will be created next time you chose a destination to trek to, if logging is enabled.
 
-Some Android devices allow editing of this kind of file directly on the device. On others you may have to copy the file to your desktop, edit it, copy it back to your device.
+## Enable logging
+ - Launch Trek2There
+ - Settings > About
+ - Tap and hold on the version number (see the "+" to the right of the version number) 
 
-On iOS, connect your device to your desktop to computer using iTunes or another iOS device browser (eg: iExplorer). Browse to the Trek2There app, and copy the enter ArcGIS folder to your desktop. Edit the settings file on your desktop and copy the entire folder back to the device.
+## Disable logging
+ - Launch Trek2There
+ - Settings > About
+ - Tap and hold on the version number (see the "-" to the right of the version number) 
 
 ## View trek log information
- - Browse to ArcGIS > AppStudio > Data on your device
+ - Browse to ArcGIS > My Treks > Databases on your device
  - Copy the .sqlite file to your desktop
- - Open the .sqlite database in a database editor. An example editor is DB Browser for SQLite.
- - If you are using DB Browser for SQLite, look at 
+ - Open the .sqlite database in a database editor. An example editor is [DB Browser for SQLite](http://sqlitebrowser.org/).
+ - When you open the database see the following:
+    - a table called "log" that lists the trekid's of each trek that you have completed
+    - corresponding tables with each trekid listed in the log table. Each trek table contains each position recorded by the positionSource.
 
 
 
