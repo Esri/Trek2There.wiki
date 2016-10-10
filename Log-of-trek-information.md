@@ -30,8 +30,8 @@ You can copy this sqlite database off your device for analysis. Trekking to each
 
 ## View trek log information
  - Browse to ArcGIS > My Treks > Databases on your device
- - Copy the .sqlite file to your desktop
- - Open the .sqlite database in a database editor. An example editor is [DB Browser for SQLite](http://sqlitebrowser.org/).
+ - Copy the 88d6a7096b74c7b5cf868ad4b2c774f3.sqlite file to your desktop
+ - Open the database in a database editor. An example editor is [DB Browser for SQLite](http://sqlitebrowser.org/).
  - When you open the database see the following:
     - a table called "log" that lists the trekid's of each trek that you have completed
     - corresponding tables with each trekid listed in the log table. Each trek table contains each position recorded by the positionSource.
