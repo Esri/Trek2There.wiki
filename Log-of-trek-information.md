@@ -3,12 +3,12 @@ Trek2There can log trek information for analysis post travel. Data that is logge
 - timestamp - time and date of current position
 - pos_lat - current latitude
 - pos_long - current longitude
-- **pos_dir - direction from current position to the destination**
+- pos_dir - direction of travel at current position
 - klat - kalman filtered value of current position latitude
 - klong - kalman filtered value of current position longitude
-- **az_to - bearing to destination from current position**
+- az_to - bearing to destination from current position
 - dist_to - distance to destination from current position
-- **degrees_off - ?**
+- degrees_off - bearing to destination minus the direction of travel at current position. This is the direction that the arrow points too.
 
 This information is saved to a sqlite database on your device. You can copy this file to your desktop for analysis after completing your trek.
 
