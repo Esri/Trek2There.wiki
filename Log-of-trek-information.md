@@ -21,7 +21,9 @@ You can copy this sqlite database off your device for analysis. Trekking to each
 ## Enable logging
  - Launch Trek2There
  - Settings > About
- - Tap and hold on the version number (see the "+" to the right of the version number) 
+ - Tap and hold on the version number (see the "+" to the right of the version number). 
+
+NB: When you close the About page, your logging setting will be remembered until you next come back and tap and hold on the version number. The "+" or "-" symbol wont automatically be displayed when you come back to the About page.
 
 ## Disable logging
  - Launch Trek2There
