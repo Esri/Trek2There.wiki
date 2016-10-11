@@ -1,4 +1,4 @@
-Trek2There can log trek information for analysis post travel. Data that is logged comes from the positionSource and will vary depending on what information is available from your device. Information that can be saved is:
+Trek2There can log trek information for analysis post travel. Information that is logged comes from the [PositionSource](http://doc.qt.io/qt-5/location-positioning-qml.html#positionsource) and will vary depending on what information is available from your device. Information that can be reported by the PositionSource is:
 
 - timestamp - time and date of current position
 - pos_lat - current latitude
@@ -8,7 +8,7 @@ Trek2There can log trek information for analysis post travel. Data that is logge
 - klong - kalman filtered value of current position longitude
 - az_to - bearing to destination from current position
 - dist_to - distance to destination from current position
-- degrees_off - bearing to destination minus the direction of travel at current position. This is the direction that the arrow points too.
+- degrees_off - bearing to destination minus the direction of travel at current position. This is the direction that the arrow points to.
 
 This information is saved to a sqlite database on your device. You can copy this file to your desktop for analysis after completing your trek.
 
