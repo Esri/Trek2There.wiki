@@ -1,4 +1,4 @@
-1.1.15 - xx April 207
+1.1.15 - 1 April 207
  - Copy paste on iOS improved (copy single number value, a coordinate pair, or json coordinates).
  - When you are not moving, the direction arrow now has a strike-through symbol.
  - Scale of Setting icon in the 'no destination set' message has been improved.
