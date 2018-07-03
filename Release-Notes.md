@@ -1,3 +1,15 @@
+3.0.036 - 27 June 2018
+ - Direct connection to an external GNSS receiver is now supported  
+ - The destination can now be entered as decimal degrees, degrees minutes seconds, degrees decimal minutes, UTM (WGS84) or MGRS coordinates.
+ - Bearing values are displayed on the navigation page (as well as the direction arrow).
+ - Accuracy value now shown to two decimal places.
+ - Reduced direction arrow bouncing when stationary.
+ - Now when using the experimental compass mode, you will see a compass indicator in the top left-hand corner of the navigation page as a reminder.
+ - Improved timing and display of arrival at your destination. 
+ - Improved speed in getting a 'fix' when Trek2There is launched from another app.
+ - Coordinates can now also be copy / pasted from another app on Android (previously only iOS).
+ - On Windows, when you launch Trek2There from another app, a new instance is no longer launched if an existing one is already open
+
 2.0.302 - 29 June 2017
  - The arrival message has been removed. You will continue to see distances to your destination until you click ‘End’.
  - First person (augmented reality) view has been added. Tilt your device upwards to see your destination overlaid on your devices camera view.
