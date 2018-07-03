@@ -1,4 +1,4 @@
-3.0.036 - 27 June 2018
+3.0.36 - 27 June 2018
  - Direct connection to an external GNSS receiver is now supported  
  - The destination can now be entered as decimal degrees, degrees minutes seconds, degrees decimal minutes, UTM (WGS84) or MGRS coordinates.
  - Bearing values are displayed on the navigation page (as well as the direction arrow).
