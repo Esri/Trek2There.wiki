@@ -1,6 +1,6 @@
 3.1.19 - 8 Feb 2021
  - Tap the satellite icon to see new location status data, map, and debug pages.
- - On the location status data page see current geographic coordinates, and switch coordinate formats by tapping on the latitude, longitude or USNG labels.
+ - On the location status data page see current geographic coordinates, switch coordinate formats by tapping on the latitude, longitude or USNG labels, and copy paste coordinate values to from other apps.
  - On the location status map page see your current location (only if online)
  - On the location status debug page see incoming NMEA messages and choose to pause, record (to a NMEA log file) or clear messages.
  - On Windows, connections to bluetooth GNSS receivers are now more stable.
