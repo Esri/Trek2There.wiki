@@ -3,7 +3,7 @@
  - On the location status data page see current geographic coordinates, switch coordinate formats by tapping on the latitude, longitude or USNG labels, and copy paste coordinate values to from other apps.
  - On the location status map page see your current location (only if online)
  - On the location status debug page see incoming NMEA messages and choose to pause, record (to a NMEA log file) or clear messages.
- - On Windows, connections to bluetooth GNSS receivers are now more stable.
+ - On Windows, connections to Bluetooth GNSS receivers are now more stable.
 
 3.0.36 - 27 June 2018
  - Direct connection to an external GNSS receiver is now supported  
